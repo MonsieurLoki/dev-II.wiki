@@ -6,10 +6,10 @@
 ## Lien des tests unitaires
 [Lien](https://github.com/MonsieurLoki/dev-II/blob/TP9/testsUnitairesFraction.py)
 
-## Code coverage 
+## Code Coverage 
 ![image](https://github.com/user-attachments/assets/504efa5c-38ee-49eb-a8e4-89c079fe4edc)
 
-## Rapport de Couverture du Projet
+## Analyse Code Coverage
 
 ### Taux Global de Couverture : **61%**
 
