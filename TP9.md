@@ -7,7 +7,7 @@
 [Lien](https://github.com/MonsieurLoki/dev-II/blob/TP9/testsUnitairesFraction.py)
 
 ## Code coverage 
-![image](https://github.com/user-attachments/assets/43e44235-8ec1-4d60-a809-82c761d62df9)
+![image](https://github.com/user-attachments/assets/504efa5c-38ee-49eb-a8e4-89c079fe4edc)
 
 ## Rapport de Couverture du Projet
 
