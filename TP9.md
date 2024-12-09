@@ -15,15 +15,15 @@
 
 #### `fraction.py`
 - **Couverture : 60%**
-  - La majorité des fonctionnalités de base, comme le constructeur, les opérations mathématiques (`__add__`, `__sub__`, etc.) et les vérifications (`is_zero`, `is_integer`, etc.), sont bien couvertes.
-  - Cependant, certaines parties du code, notamment les branches spécifiques ou les cas limites, ne sont pas testées :
+  - La majorité des fonctionnalités de base comme le constructeur, les opérations mathématiques (`__add__`, `__sub__`, etc.) et les vérifications (`is_zero`, `is_integer`, etc.), sont bien couvertes.
+  - Cependant, certaines parties du code notamment les branches spécifiques ou les cas limites ne sont pas testées :
     - **Cas non testés :**
       - Gestion des très grandes fractions.
-      - Gestion des erreurs ou comportements inattendus.
+      - Gestion des erreurs ou des comportements inattendus.
 
 #### `testsUnitairesFractions.py`
 - **Couverture : 62%**
-  - Les tests couvrent correctement la majorité des méthodes, mais des cas plus spécifiques ou rares pourraient être ajoutés :
+  - Les tests couvrent correctement la majorité des méthodes mais des cas plus spécifiques ou rares pourraient être ajoutés :
     - **Améliorations suggérées :**
       - Ajouter des tests pour les fractions négatives ou nulles.
       - Tester des cas de puissances complexes dans `__pow__`.
@@ -39,12 +39,12 @@
   - La conversion des fractions (`as_mixed_number`, `__str__`).
 
 ### Faiblesses
-- Avec **61% de couverture**, certains cas limites et branches spécifiques ne sont pas testés, notamment :
+- Avec **61% de couverture** certains cas limites et branches spécifiques ne sont pas testés, comme par exemple:
   - Les exceptions.
   - Les scénarios extrêmes.
 
 ### Recommandations
 1. Ajouter des tests pour les cas limites.
 2. Cibler les lignes non couvertes via le rapport HTML.
-3. Tester davantage les exceptions et scénarios complexes.
+3. Tester davantage les exceptions et les scénarios complexes.
 
