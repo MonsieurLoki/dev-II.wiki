@@ -43,8 +43,4 @@
   - Les exceptions.
   - Les scénarios extrêmes.
 
-### Recommandations
-1. Ajouter des tests pour les cas limites.
-2. Cibler les lignes non couvertes via le rapport HTML.
-3. Tester davantage les exceptions et les scénarios complexes.
 
