@@ -7,7 +7,7 @@
 [Lien](https://github.com/MonsieurLoki/dev-II/blob/TP9/testsUnitairesFraction.py)
 
 ## Tableau Excel
-
+[tests_values_fractions.xlsx](tests_values_fractions.xlsx)
 ## Code Coverage 
 ![image](https://github.com/user-attachments/assets/504efa5c-38ee-49eb-a8e4-89c079fe4edc)
 
