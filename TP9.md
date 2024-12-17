@@ -1,5 +1,8 @@
 # Classe Fraction Test
 
+## Vidéo
+[https://ephec-my.sharepoint.com/:v:/r/personal/he202278_students_ephec_be/Documents/dev%20II/2024-12-17%2012-54-32.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Mk0Se1](https://ephec-my.sharepoint.com/:v:/r/personal/he202278_students_ephec_be/Documents/dev%20II/2024-12-17%2012-54-32.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Mk0Se1)
+
 ## Lien classe fraction avec l'outil Pydoc
 [Lien](https://github.com/MonsieurLoki/dev-II/blob/TP9/fractionPydoc.py)
 
