@@ -10,11 +10,11 @@
 [tests_values_fractions.xlsx](https://github.com/MonsieurLoki/dev-II/raw/refs/heads/TP9/tests_values_fractions.xlsx)
 
 ## Code Coverage 
-![image](https://github.com/user-attachments/assets/504efa5c-38ee-49eb-a8e4-89c079fe4edc)
+![image](https://github.com/user-attachments/assets/684a77bc-c470-474a-82d6-b5151f6fc2ee)
 
 ## Analyse Code Coverage
 
-### Taux Global de Couverture : **61%**
+### Taux Global de Couverture : **74%**
 
 #### `fraction.py`
 - **Couverture : 60%**
@@ -25,7 +25,7 @@
       - Gestion des erreurs ou des comportements inattendus.
 
 #### `testsUnitairesFractions.py`
-- **Couverture : 62%**
+- **Couverture : 85%**
   - Les tests couvrent correctement la majorité des méthodes mais des cas plus spécifiques ou rares pourraient être ajoutés :
     - **Améliorations suggérées :**
       - Ajouter des tests pour les fractions négatives ou nulles.
